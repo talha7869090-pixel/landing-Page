@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body {
+            font-family: Arial, sans-serif;
+              background: linear-gradient(rgb(139, 6, 139)30%  rgb(221, 13, 221)20% rgb(231, 150, 0)50%);            
+}
+
+.container {
+              display: flex;
+              justify-content: space-between;
+              padding: 20px 40px; 
+              align-items: center;
+              background-color: black;
+}
+
+
+
+.nav {
+        text-decoration: none;
+        color: aliceblue;
+        margin: 0 15px;
+}
+
+.nav-buttton {
+                 color:( orange),( purple), purple;
+                 box-sizing: border-box;
+                 margin-top: auto;
+                 margin-left: 20px;
+}
+
+.logo {
+         font-size: 28px;
+         font-weight: bold;
+}
+
+
+.logo image {
+                display: block;
+                font-size: 11px;
+                font-weight: normal;
+                background-color: aliceblue;
+}
+
+.logo img {
+              min-width: 100px;
+              height: 50px;
+              background-color: aliceblue;
+}
+
+.hero-text {
+              font-size: 16px;
+              align-items: center;
+
+}
+
+.hero-text p {
+          font-size: 16px;
+          font-weight: medium;
+          font-family: Arial, sans-serif;
+}
+
+.container2 {
+               display: flex;
+              justify-content: space-between;
+              padding: 20px 40px; 
+              align-items: center;
+}
+
+.card {
+        font-size: 28px;
+        font-weight: bold;
+        box-sizing: border-box;
+        box-shadow: 120px;
+
+}
+
+.card-image {
+                min-width: 50%;
+                max-height: 50%;
+                display: flex;
+
+}
